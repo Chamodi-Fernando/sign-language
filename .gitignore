@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Model and data artifacts
+*.pth
+*.pt
+*.onnx
+*.bin
+*.h5
+*.ckpt
+*.joblib
+*.pkl
+*.zip
+*.tar
+*.gz
+
+# Local config and notebooks
+kaggle.json
+.ipynb_checkpoints/
+
+# Images and outputs
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.gif
+*.tiff
+
+# OS files
+.DS_Store
+Thumbs.db
